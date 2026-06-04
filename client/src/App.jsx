@@ -22,7 +22,7 @@ const completedTasks = tasks.filter(
   const fetchTasks = async () => {
     try {
       const response = await axios.get(
-        "http://localhost:5000/api/tasks"
+        "https://task-manager-api-6168.onrender.com/api/tasks"
       );
 
       setTasks(response.data);
@@ -36,7 +36,7 @@ const completedTasks = tasks.filter(
 
     try {
       await axios.post(
-        "http://localhost:5000/api/tasks",
+        "https://task-manager-api-6168.onrender.com/api/tasks",
         {
           title: title,
           dueDate: dueDate,
@@ -45,7 +45,7 @@ const completedTasks = tasks.filter(
       const toggleTask = async (id) => {
   try {
     await axios.patch(
-      `http://localhost:5000/api/tasks/${id}`
+      `https://task-manager-api-6168.onrender.com/api/tasks/${id}`
     );
 
     fetchTasks();
@@ -73,7 +73,7 @@ if (!confirmDelete) {
 }
   try {
     await axios.delete(
-      `http://localhost:5000/api/tasks/${id}`
+      `https://task-manager-api-6168.onrender.com/api/tasks/${id}`
     );
 
     fetchTasks();
