@@ -28,11 +28,12 @@ Backend:
 
 ## Project Structure
 
+```text
 task-manager/
 ├── client/
 ├── server/
 └── README.md
-
+```
 ## Installation
 
 ### Frontend
