@@ -1,16 +1,62 @@
-# React + Vite
+# Task Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack Task Manager application built using React and Node.js.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Create tasks
+- Delete tasks
+- Mark tasks as completed
+- Filter tasks (All, Active, Completed)
+- Due date support
+- Overdue task highlighting
+- Active and completed task counts
+- Delete confirmation
+- JSON file persistence
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Frontend:
+- React
+- Axios
+- Vite
 
-## Expanding the ESLint configuration
+Backend:
+- Node.js
+- Express
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project Structure
+
+task-manager/
+├── client/
+├── server/
+└── README.md
+
+## Installation
+
+### Frontend
+
+```bash
+cd client
+npm install
+npm run dev
+```
+
+### Backend
+
+```bash
+cd server
+npm install
+npm run dev
+```
+
+## Future Improvements
+
+- User authentication
+- Database integration (MongoDB)
+- Drag and drop tasks
+- Task categories
+
+## Author
+
+Abhay Das
